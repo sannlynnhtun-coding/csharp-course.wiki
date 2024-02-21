@@ -1,4 +1,4 @@
 # Db Connectors
-- [ADO.NET](Console-App-using-ADO.NET)
-- [Dapper](Console-App-using-Dapper)
-- [EF Core](Console-App-using-EF-Core)
+- [Consoel App using ADO.NET](Console-App-using-ADO.NET)
+- [Console App using Dapper](Console-App-using-Dapper)
+- [Console App Using EF Core](Console-App-using-EF-Core)
