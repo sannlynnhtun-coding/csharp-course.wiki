@@ -1,7 +1,7 @@
 > Entity framework is an Object Relational Mapping (ORM) framework that gives developers an automated way to store and access databases.
 
 Open a terminal and install them with this command.
-```csharp
+```bash
 dotnet add package Microsoft.EntityFrameworkCore
 dotnet add package Microsoft.EntityFrameworkCore.SqlServer 
 ```
