@@ -1,7 +1,7 @@
 # [Home](https://github.com/sannlynnhtun-coding/csharp-course/wiki)
 - [Getting Started](Getting-Started)
 
-# Db Connectors
+# Day 1 [Db Connectors]
 - [Console App using ADO.NET](Console-App-using-ADO.NET)
 - [Console App using Dapper](Console-App-using-Dapper)
 - [Console App using EF Core](Console-App-using-EF-Core)
