@@ -7,3 +7,6 @@ Welcome to the csharp-course wiki!
 - [Console App using ADO.NET](Console-App-using-ADO.NET)
 - [Console App using Dapper](Console-App-using-Dapper)
 - [Console App using EF Core](Console-App-using-EF-Core)
+
+# Day 2 [ASP.NET Core Web API (REST API / RESTful API)]
+- 
