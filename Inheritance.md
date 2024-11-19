@@ -204,11 +204,61 @@ class Dog : Animal {
 
 ---
 
-### **Summary**
-- **Inheritance**: Enables one class to reuse or extend another class's functionality.
-- **Types**: Single, multilevel, hierarchical, and (via interfaces) multiple inheritance.
-- **Modifiers**: `public`, `protected`, `private` control access in derived classes.
-- **Overriding**: Allows modifying base class behavior in derived classes using `virtual` and `override`.
-- **Interfaces**: Used for multiple inheritance.
+### **Abstraction**
 
-Inheritance promotes **code reuse** and enhances the **maintainability** of applications. Use it judiciously to avoid overly complex hierarchies.
+> **Abstraction** in C# allows you to hide the implementation details and show only the essential features of an object. It helps in reducing complexity and allows you to focus on what an object does instead of how it does it.
+
+#### **Abstract Classes**
+
+- **Abstract Class**: Cannot be instantiated and may contain abstract methods that must be implemented by derived classes.
+- **Abstract Method**: A method without a body that must be overridden in derived classes.
+
+**Example:**
+```csharp
+abstract class Animal {
+    public abstract void Sound();
+    
+    public void Sleep() {
+        Console.WriteLine("This animal sleeps.");
+    }
+}
+
+class Dog : Animal {
+    public override void Sound() {
+        Console.WriteLine("The dog barks.");
+    }
+}
+
+// Usage
+Dog dog = new Dog();
+dog.Sound(); // Output: The dog barks.
+dog.Sleep(); // Output: This animal sleeps.
+```
+
+#### **Interfaces**
+
+- **Interface**: Defines a contract that implementing classes must fulfill. Interfaces can contain methods, properties, events, and indexers but no implementation.
+
+**Example:**
+```csharp
+interface IAnimal {
+    void Sound();
+}
+
+class Dog : IAnimal {
+    public void Sound() {
+        Console.WriteLine("The dog barks.");
+    }
+}
+
+// Usage
+Dog dog = new Dog();
+dog.Sound(); // Output: The dog barks.
+```
+
+### **Summary**
+- **Abstraction**: Hides complex implementation details and shows only the necessary features.
+- **Abstract Classes**: Define methods to be implemented by derived classes.
+- **Interfaces**: Define a contract for classes to implement.
+
+Abstraction helps in managing complexity and focusing on the relevant aspects of an object, making your code more modular and easier to maintain. Combining **inheritance** and **abstraction** can lead to highly reusable and flexible code structures.
