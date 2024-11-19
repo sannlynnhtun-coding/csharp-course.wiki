@@ -45,7 +45,7 @@ namespace HelloWorld
 > Install additional extensions and NuGet packages to enhance your development experience. You can find these in the Visual Studio Marketplace.
 
 ### **Summary**
-- **Install Visual Studio**: Download and install Visual Studio](https://visualstudio.microsoft.com/downloads/).
+- **Install Visual Studio**: Download and install Visual Studio.
 - **Install .NET SDK**: Ensure the .NET SDK is installed.
 - **Create a New Project**: Start a new project using the Console App template.
 - **Write and Run Code**: Write your C# code and run the project.
