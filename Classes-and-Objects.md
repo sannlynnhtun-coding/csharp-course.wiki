@@ -153,6 +153,8 @@ myDog.Bark(); // Output: Golden Retriever is barking.
 
 Classes and objects form the foundation of Object-Oriented Programming in C#, promoting modularity, reusability, and encapsulation.
 
+---
+
 ### **Why Use Properties Instead of Fields?**
 
 > Using **properties** instead of directly exposing **fields** in C# is a good practice due to the benefits of **encapsulation**, **data validation**, and **flexibility**. While fields are simple and straightforward, they lack the ability to control how data is accessed or modified.
