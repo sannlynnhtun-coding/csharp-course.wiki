@@ -1,6 +1,3 @@
-### **_Sidebar.md**
-
-```markdown
 # C# Basics Wiki
 
 - **[Home](Home)**  
