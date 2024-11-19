@@ -44,8 +44,8 @@
 - **[Useful Libraries](Useful-Libraries)**  
   Libraries and tools for C# development.
    - [Microsoft.Data.SqlClient](Microsoft.Data.SqlClient)
-   - Dapper
-   - EFCore
-   - HttpClient
-   - RestSharp
-   - Refit
+   - [Dapper](Dapper)
+   - [EFCore](EFCore)
+   - [HttpClient](HttpClient)
+   - [RestSharp](RestSharp)
+   - [Refit](Refit)
