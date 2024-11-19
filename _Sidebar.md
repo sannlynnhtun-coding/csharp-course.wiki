@@ -1,11 +1,10 @@
 # C# Basics Wiki
 
 - **[Home](Home)**  
-  Overview of C# Basics
 
 ## Core Concepts
 - **[Introduction to C#](Introduction-to-C%23)**  
-  Learn the fundamentals of the language.
+  What is C#?
 - **[Variables and Data Types](Variables-and-Data-Types)**  
   Understand how to declare and use variables.
 - **[Operators](Operators)**  
