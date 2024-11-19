@@ -1,12 +1,1 @@
-Welcome to the csharp-course wiki!
-
-# [Home](https://github.com/sannlynnhtun-coding/csharp-course/wiki)
-- [Getting Started](Getting-Started)
-
-# Day 1 [Db Connectors]
-- [Console App](Console-App)
-- [Console App using ADO.NET (CRUD)](Console-App-using-ADO.NET)
-- [Console App using Dapper (CRUD)](Console-App-using-Dapper)
-- [Console App using EF Core (CRUD)](Console-App-using-EF-Core)
-
-# Day 2 [ASP.NET Core Web API (REST API / RESTful API)]
+![asp net core developer](https://github.com/user-attachments/assets/a350a1c8-41b5-4148-b78f-b54440a90dee)
