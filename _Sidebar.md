@@ -4,7 +4,7 @@
   Overview of C# Basics
 
 ## Core Concepts
-- **[Introduction to C#](Introduction-to-C#)**  
+- **[Introduction to C#](Introduction-to-C%23)**  
   Learn the fundamentals of the language.
 - **[Variables and Data Types](Variables-and-Data-Types)**  
   Understand how to declare and use variables.
