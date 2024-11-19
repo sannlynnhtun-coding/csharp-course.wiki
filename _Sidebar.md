@@ -43,3 +43,9 @@
   Installing Visual Studio and .NET SDK.
 - **[Useful Libraries](Useful-Libraries)**  
   Libraries and tools for C# development.
+   - Microsoft.Data.SqlClient
+   - Dapper
+   - EFCore
+   - HttpClient
+   - RestSharp
+   - Refit
