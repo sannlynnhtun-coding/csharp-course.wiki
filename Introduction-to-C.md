@@ -18,6 +18,7 @@ C#:
 - Definition: C# is a programming language developed by Microsoft.
 - Purpose: It's used to write code that can perform various tasks, ranging from simple calculations to complex applications.
 - Function: Think of it as the language and grammar you use to instruct a computer on what to do.
+
 .NET:
 - Definition: .NET is a framework, also developed by Microsoft.
 - Purpose: It provides a vast library of pre-written code, tools, and services to make building applications easier and faster.
