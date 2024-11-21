@@ -2,6 +2,8 @@
 > **Microsoft.Data.SqlClient** provides data access for Microsoft SQL Server and Azure SQL Database.
 Sure, let's walk through each method in the `AdoDotNetExample` class to summarize its functionality:
 
+### Explanation
+
 ### 1. Constructor
 ```csharp
 public AdoDotNetExample(SqlConnectionStringBuilder sqlConnectionStringBuilder)
