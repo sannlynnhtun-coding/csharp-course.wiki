@@ -1,6 +1,17 @@
 ### Dapper
 > **Dapper** is a simple object mapper for .NET, making it easy to work with databases.
 
+**BlogModel.cs**
+```csharp
+public class BlogModel
+{
+    public int BlogId { get; set; }
+    public string BlogTitle { get; set; }
+    public string BlogAuthor { get; set; }
+    public string BlogContent { get; set; }
+}
+```
+
 #### 1. Constructor
 ```csharp
 public DapperExample(SqlConnectionStringBuilder sqlConnectionStringBuilder)
