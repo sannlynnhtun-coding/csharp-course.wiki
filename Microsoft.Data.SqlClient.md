@@ -1,8 +1,18 @@
 ### Microsoft.Data.SqlClient
 > **Microsoft.Data.SqlClient** provides data access for Microsoft SQL Server and Azure SQL Database.
-Sure, let's walk through each method in the `AdoDotNetExample` class to summarize its functionality:
 
-### 1. Constructor
+**BlogModel.cs**
+```csharp
+public class BlogModel
+{
+    public int BlogId { get; set; }
+    public string BlogTitle { get; set; }
+    public string BlogAuthor { get; set; }
+    public string BlogContent { get; set; }
+}
+```
+
+#### 1. Constructor
 ```csharp
 public AdoDotNetExample(SqlConnectionStringBuilder sqlConnectionStringBuilder)
 {
@@ -11,7 +21,7 @@ public AdoDotNetExample(SqlConnectionStringBuilder sqlConnectionStringBuilder)
 ```
 **Summary**: The constructor initializes the class with a `SqlConnectionStringBuilder` object, which is used to manage the database connection string.
 
-### 2. Read Method
+#### 2. Read Method
 ```csharp
 public void Read()
 {
@@ -26,13 +36,14 @@ public void Read()
         {
             DataTable dt = new DataTable();
             sqlDataAdapter.Fill(dt);
-
-            foreach (DataRow dr in dt.Rows)
+            
+            var blogs = ConvertToBlogModels(dt);
+            foreach (var blog in blogs)
             {
-                Console.WriteLine($"Blog Id => {dr["BlogId"]}");
-                Console.WriteLine($"Blog Title => {dr["BlogTitle"]}");
-                Console.WriteLine($"Blog Author => {dr["BlogAuthor"]}");
-                Console.WriteLine($"Blog Content => {dr["BlogContent"]}");
+                Console.WriteLine($"Blog Id => {blog.BlogId}");
+                Console.WriteLine($"Blog Title => {blog.BlogTitle}");
+                Console.WriteLine($"Blog Author => {blog.BlogAuthor}");
+                Console.WriteLine($"Blog Content => {blog.BlogContent}");
                 Console.WriteLine("--------------------------------");
             }
         }
@@ -41,9 +52,9 @@ public void Read()
     }
 }
 ```
-**Summary**: This method connects to the database, executes a `SELECT` query to retrieve all rows from the `tbl_blog` table, and prints each row's data to the console.
+**Summary**: This method connects to the database, executes a `SELECT` query to retrieve all rows from the `tbl_blog` table, converts the resulting `DataTable` to a list of `BlogModel` objects, and prints each blog's data to the console.
 
-### 3. Edit Method
+#### 3. Edit Method
 ```csharp
 public void Edit(string id)
 {
@@ -60,26 +71,26 @@ public void Edit(string id)
                 DataTable dt = new DataTable();
                 sqlDataAdapter.Fill(dt);
 
-                if (dt.Rows.Count == 0)
+                var blogs = ConvertToBlogModels(dt);
+                if (blogs.Count == 0)
                 {
                     Console.WriteLine("No data found.");
                     return;
                 }
 
-                DataRow dr = dt.Rows[0];
-                Console.WriteLine($"Blog Id => {dr["BlogId"]}");
-                Console.WriteLine($"Blog Title => {dr["BlogTitle"]}");
-                Console.WriteLine($"Blog Author => {dr["BlogAuthor"]}");
-                Console.WriteLine($"Blog Content => {dr["BlogContent"]}");
-                Console.WriteLine("--------------------------------");
+                var blog = blogs[0];
+                Console.WriteLine($"Blog Id => {blog.BlogId}");
+                Console.WriteLine($"Blog Title => {blog.BlogTitle}");
+                Console.WriteLine($"Blog Author => {blog.BlogAuthor}");
+                Console.WriteLine($"Blog Content => {blog.BlogContent}");
             }
         }
     }
 }
 ```
-**Summary**: This method retrieves a specific blog entry based on the provided `id`, prints the details if found, or indicates that no data was found.
+**Summary**: This method retrieves a specific blog entry based on the provided `id`, converts the resulting `DataTable` to a list of `BlogModel` objects, prints the details if found, or indicates that no data was found.
 
-### 4. Create Method
+#### 4. Create Method
 ```csharp
 public void Create(string title, string author, string content)
 {
@@ -104,7 +115,7 @@ public void Create(string title, string author, string content)
 ```
 **Summary**: This method inserts a new blog entry into the `Tbl_Blog` table with the provided `title`, `author`, and `content`, and indicates whether the save operation was successful.
 
-### 5. Update Method
+#### 5. Update Method
 ```csharp
 public void Update(int id, string title, string author, string content)
 {
@@ -132,7 +143,7 @@ public void Update(int id, string title, string author, string content)
 ```
 **Summary**: This method updates an existing blog entry in the `Tbl_Blog` table based on the provided `id`, `title`, `author`, and `content`, and indicates whether the update operation was successful.
 
-### 6. Delete Method
+#### 6. Delete Method
 ```csharp
 public void Delete(int id)
 {
@@ -152,3 +163,24 @@ public void Delete(int id)
 }
 ```
 **Summary**: This method deletes a blog entry from the `Tbl_Blog` table based on the provided `id`, and indicates whether the delete operation was successful.
+
+### Helper Method: Convert DataTable to List of BlogModel
+```csharp
+private List<BlogModel> ConvertToBlogModels(DataTable dt)
+{
+    var blogs = new List<BlogModel>();
+    foreach (DataRow row in dt.Rows)
+    {
+        var blog = new BlogModel
+        {
+            BlogId = Convert.ToInt32(row["BlogId"]),
+            BlogTitle = row["BlogTitle"].ToString(),
+            BlogAuthor = row["BlogAuthor"].ToString(),
+            BlogContent = row["BlogContent"].ToString()
+        };
+        blogs.Add(blog);
+    }
+    return blogs;
+}
+```
+**Summary**: This helper method converts a `DataTable` to a list of `BlogModel` objects, which is used in the `Read` and `Edit` methods for easier data manipulation and readability.
