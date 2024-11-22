@@ -1,3 +1,5 @@
+![0_Jlv_4jtIjpQXsRZ9](https://github.com/user-attachments/assets/39ddbfe0-d068-4cd9-99f1-586a5b592d4a)
+
 #### **GraphQL**
 
 > GraphQL is a query language for your API, and a server-side runtime for executing queries by using a type system you define for your data. It was developed by Facebook and released in 2015. It allows clients to request exactly the data they need, making it more efficient and powerful than traditional REST APIs.
@@ -33,6 +35,8 @@
 #### **Summary**
 
 - **GraphQL** offers a flexible and efficient way to interact with your data by allowing clients to specify exactly what they need. It reduces over-fetching and under-fetching, supports real-time data updates, and provides a strongly-typed schema for better predictability and self-documentation.
+
+![image](https://github.com/user-attachments/assets/a64c6a6b-d405-41bf-96c7-f6024881d3c3)
 
 ### Step 1: Setting Up the ASP.NET Core Web API with HotChocolate
 
