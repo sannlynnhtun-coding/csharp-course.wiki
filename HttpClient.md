@@ -28,11 +28,11 @@ The `HttpClientExample` class demonstrates how to use the `HttpClient` class in 
 ```csharp
 public async Task Run()
 {
-    //await Read();
-    //await Edit(1);
-    //await Edit(100);
-    //await Create("title", "body", 1);
-    //await Update(1, "updated title", "updated body", 1);
+    await Read();
+    await Edit(1);
+    await Edit(100);
+    await Create("title", "body", 1);
+    await Update(1, "updated title", "updated body", 1);
     await Delete(1);
 }
 ```
