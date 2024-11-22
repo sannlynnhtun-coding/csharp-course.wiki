@@ -2,8 +2,6 @@
 
 > RepoDB is a hybrid .NET ORM library that provides a high-level abstraction for database operations, combining the ease of use of micro-ORMs like Dapper with some of the advanced features of full ORMs like Entity Framework.
 
-### BlogModel Class
-
 **BlogModel.cs**
 ```csharp
 public class BlogModel
