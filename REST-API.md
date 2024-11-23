@@ -1,3 +1,5 @@
+![What-is-an-API](https://github.com/user-attachments/assets/7d569226-4e1b-43be-9bd8-8afbababf8bd)
+
 ### What is a REST API?
 > A REST API (Representational State Transfer Application Programming Interface) is an architectural style for designing networked applications. It enables communication between different software systems over the internet using standard HTTP methods.
 
